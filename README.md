@@ -42,7 +42,7 @@ claude plugin marketplace add krumjahn/vividsites-connectors
 claude plugin install vividsites@vividsites
 ```
 
-The Claude manifest declares a required, sensitive `userConfig` setting. `.mcp.json` uses `${user_config.VIVIDSITES_API_KEY}` in its Authorization header; no key is bundled or read implicitly from the environment. Use a current Claude Code release supporting plugin user configuration.
+The Claude manifest declares a required, sensitive `userConfig` setting. Its remote MCP server uses `${user_config.api_key}` in the Authorization header; no key is bundled or read implicitly from the environment. Use a current Claude Code release supporting plugin user configuration. If prompted after an update, re-enter your personal key privately.
 
 This direct Claude Code installation is separate from a public Claude directory listing. Anthropic’s directory requires a separate connector submission for our remote server and OAuth 2.0 for authenticated remote MCP servers. The current API-key service does not yet satisfy that directory requirement. See [Anthropic’s plugin submission guide](https://claude.com/docs/plugins/submit) and [Software Directory Policy](https://support.claude.com/en/articles/13145358-anthropic-software-directory-policy).
 
