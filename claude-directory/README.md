@@ -4,7 +4,7 @@ Search and preview cinematic website designs, retrieve build prompts, and get ed
 
 ## Connect your account
 
-Get your personal key from [VividSites MCP setup](https://www.vividsites.app/mcp). When enabling this plugin, enter the key in Claude’s secure configuration prompt. The plugin sends it only to the VividSites HTTPS connector as an authorization header. Don’t paste your key into a chat, file or shell command.
+In Claude, connect VividSites and sign in to your paid VividSites library account. Approve library access on the VividSites consent page. Use [Connected apps](https://www.vividsites.app/oauth/connections) in your VividSites account to revoke access. For manual API-key installation in other clients, see [MCP setup](https://www.vividsites.app/mcp).
 
 Try: “Find three cinematic website templates for an architecture studio and show me the previews.” This plugin does not publish or deploy your site.
 
